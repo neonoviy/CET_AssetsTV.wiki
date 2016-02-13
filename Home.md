@@ -1,1 +1,1 @@
-Welcome to the CET_AssetsTV wiki!
+[AsetsTV snippet](https://github.com/neonoviy/CET_AssetsTV/wiki/assetsTV-snippet)
